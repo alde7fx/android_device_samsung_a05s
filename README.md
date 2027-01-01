@@ -168,4 +168,4 @@ For pull requests: branch from `fox_12.1`, one change per commit, test on a real
 
 ## Credits
 
-[@alde7fx](https://github.com/alde7fx) (maintainer) · [@SlingShotTheHot](https://github.com/SlingShotTheHot) (vibration and Ilitek touch) · [PH0X1K](https://github.com/PH0X1K), FathanIhdhar296, TheNoobDevs, jokonotobot0 (base device tree) · OrangeFox Recovery and TWRP teams
+[@ptindokomisi-cloud](https://github.com/ptindokomisi-cloud) (maintainer) · [@SlingShotTheHot](https://github.com/SlingShotTheHot) (vibration and Ilitek touch) · [PH0X1K](https://github.com/PH0X1K), FathanIhdhar296, TheNoobDevs, jokonotobot0 (base device tree) · OrangeFox Recovery and TWRP teams
