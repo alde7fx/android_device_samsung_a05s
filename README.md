@@ -2,6 +2,18 @@
 
 Device tree for building OrangeFox Recovery R12.0 for the Samsung Galaxy A05s (SM-A057F), codename `a05s`.
 
+> ## ✅ Ready to flash
+>
+> **OrangeFox R12.0 is released. You do not need to build anything.**
+>
+> ### [⬇️ DOWNLOAD FROM RELEASES](https://github.com/alde7fx/android_device_samsung_a05s/releases/tag/R12.0-a05s)
+>
+> 1. Open the release page and download the `.tar` file under **Assets**.
+> 2. Flash it in the **AP** slot with Odin.
+> 3. Boot directly into recovery.
+>
+> Read the [Flashing guide](#flashing-guide) first. Unlocked bootloader and patched vbmeta are required. For **SM-A057F** only.
+
 > **Status:** Release. All recovery features are working, including Ilitek and Himax touch.
 >
 > Note for builders: a fresh build from this tree has not been verified yet.
@@ -141,6 +153,8 @@ Decryption of the data partition uses `qseecomd`, the KeyMint service and the Ga
 
 ## Building from source
 
+Building is optional. If you only want to use the recovery, download it from [Releases](https://github.com/alde7fx/android_device_samsung_a05s/releases).
+
 ### Requirements
 
 - A 64-bit Linux machine. A recent Ubuntu release is a common choice.
@@ -201,7 +215,7 @@ This fix only covers the buttons on screen. It is not a full security barrier. A
 
 ### Steps
 
-1. If you built the image yourself, pack it: `tar -cf OrangeFox_a05s.tar recovery.img`
+1. Download the `.tar` file from the [release page](https://github.com/alde7fx/android_device_samsung_a05s/releases/tag/R12.0-a05s). If you built the image yourself, pack it: `tar -cf OrangeFox_a05s.tar recovery.img`
 2. Power off the phone.
 3. Hold Volume Up and Volume Down, then connect the USB cable to enter Download mode.
 4. Open Odin on the computer and wait for the phone to be detected.
