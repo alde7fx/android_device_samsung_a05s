@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/banner.png" alt="ALDE7FX Recovery" width="100%">
+</p>
+
 # OrangeFox Recovery for Samsung Galaxy A05s (SM-A057F): Download and Flash
 
 Download **OrangeFox R12.0**, a TWRP based custom recovery for the **Samsung Galaxy A05s** (SM-A057F, codename `a05s`, Snapdragon 680). This repository also holds the device tree.
@@ -6,9 +10,24 @@ Download **OrangeFox R12.0**, a TWRP based custom recovery for the **Samsung Gal
 
 ### [⬇️ Download OrangeFox R12.0](https://github.com/alde7fx/orangefox_device_samsung_a05s/releases/tag/R12.0-a05s)
 
-[Flash](#how-to-flash) · [Features](#working-features) · [Help](#troubleshooting) · [Build](#build-from-source) · [Source (`fox_12.1`)](https://github.com/alde7fx/orangefox_device_samsung_a05s/tree/fox_12.1)
+[Preview](#preview) · [Flash](#how-to-flash) · [Features](#working-features) · [Help](#troubleshooting) · [Build](#build-from-source) · [Source (`fox_12.1`)](https://github.com/alde7fx/orangefox_device_samsung_a05s/tree/fox_12.1)
 
 > **For SM-A057F only.** Requires an unlocked bootloader (unlocking erases all data) and a patched vbmeta. Flash at your own risk.
+
+## Preview
+
+<table>
+  <tr>
+    <td align="center"><img src="images/1-about.png" width="260" alt="About"><br><b>About</b></td>
+    <td align="center"><img src="images/2-files.png" width="260" alt="Files"><br><b>Files</b></td>
+    <td align="center"><img src="images/3-settings.png" width="260" alt="Settings"><br><b>Settings</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/4-wipe.png" width="260" alt="Wipe"><br><b>Wipe</b></td>
+    <td align="center"><img src="images/5-menu.png" width="260" alt="Menu"><br><b>Menu</b></td>
+    <td align="center"><img src="images/6-backups.png" width="260" alt="Backups"><br><b>Backups</b></td>
+  </tr>
+</table>
 
 ## Working features
 
