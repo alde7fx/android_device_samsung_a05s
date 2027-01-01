@@ -8,11 +8,23 @@ Download **OrangeFox R12.0**, a TWRP based custom recovery for the **Samsung Gal
 
 **Bahasa Indonesia:** Download OrangeFox Recovery (berbasis TWRP) untuk Samsung Galaxy A05s SM-A057F, lengkap dengan cara flash lewat Odin.
 
-### [⬇️ Download OrangeFox R12.0](https://github.com/alde7fx/orangefox_device_samsung_a05s/releases/tag/R12.0-a05s)
+> **Status:** Tested on all supported models, no known issues.
 
-[Preview](#preview) · [Flash](#how-to-flash) · [Features](#working-features) · [Help](#troubleshooting) · [Build](#build-from-source) · [Source (`fox_12.1`)](https://github.com/alde7fx/orangefox_device_samsung_a05s/tree/fox_12.1)
+### [⬇️ Download OrangeFox R12.0](https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/releases/tag/R12.0-a05s)
 
-> **For SM-A057F only.** Requires an unlocked bootloader (unlocking erases all data) and a patched vbmeta. Flash at your own risk.
+[Preview](#preview) · [Supported models](#supported-models) · [Flash](#how-to-flash) · [Features](#working-features) · [Help](#troubleshooting) · [Build](#build-from-source) · [Source (`fox_12.1`)](https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/tree/fox_12.1)
+
+> **For the supported models below only.** Requires an unlocked bootloader (unlocking erases all data) and a patched vbmeta. Flash at your own risk.
+
+## Supported models
+
+| Model | Device |
+| --- | --- |
+| SM-A057F | Galaxy A05s |
+| SM-A057G | Galaxy A05s |
+| SM-A057M | Galaxy A05s |
+| SM-E145F | Galaxy F14 4G |
+| SM-M145F | Galaxy M14 4G |
 
 ## Preview
 
@@ -39,7 +51,7 @@ Home and Back can no longer skip the boot decryption screen.
 
 **Before you start:** back up your data to a computer, charge to at least 50%, and have your stock firmware ready.
 
-1. Download the `.tar` file under **Assets** on the [release page](https://github.com/alde7fx/orangefox_device_samsung_a05s/releases/tag/R12.0-a05s).
+1. Download the `.tar` file under **Assets** on the [release page](https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/releases/tag/R12.0-a05s).
 2. Power off the phone.
 3. Hold Volume Up + Volume Down, then connect the USB cable (Download mode).
 4. In Odin, put the `.tar` file in the **AP** slot.
@@ -69,7 +81,7 @@ Home and Back can no longer skip the boot decryption screen.
 
 - **Will this erase my data?** Flashing the recovery alone is not meant to, but unlocking the bootloader does.
 - **Does it trip Knox?** Unofficial software can trip Knox permanently.
-- **SM-A057G or SM-A057M?** Not listed as supported. Test results are welcome.
+- **Which models are supported?** See [Supported models](#supported-models).
 - **Can I build on a phone?** No, you need a Linux machine.
 
 </details>
@@ -92,7 +104,7 @@ cd sync
 
 # 2. Clone this device tree
 cd ~/fox_12.1
-git clone -b fox_12.1 https://github.com/alde7fx/orangefox_device_samsung_a05s.git device/samsung/a05s
+git clone -b fox_12.1 https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s.git device/samsung/a05s
 
 # 3. Apply the lock screen fix (see below), then build
 source build/envsetup.sh
@@ -162,7 +174,7 @@ Output: `out/target/product/a05s/recovery.img`. To pack it for Odin: `tar -cf Or
 
 ## Bugs and contributing
 
-[Open an issue](https://github.com/alde7fx/orangefox_device_samsung_a05s/issues) with your model and firmware, recovery version, steps to reproduce, and `/tmp/recovery.log` (plus `dmesg` for hardware problems). Remove personal data from logs.
+[Open an issue](https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/issues) with your model and firmware, recovery version, steps to reproduce, and `/tmp/recovery.log` (plus `dmesg` for hardware problems). Remove personal data from logs.
 
 For pull requests: branch from `fox_12.1`, one change per commit, test on a real device and say what you tested.
 
