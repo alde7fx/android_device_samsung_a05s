@@ -1,0 +1,51 @@
+--- a/twres/pages/mount.xml
++++ b/twres/pages/mount.xml
+@@ -380,13 +380,11 @@
+ 
+ 			<action>
+ 				<touch key="home"/>
+-				<action function="set">tw_page_done=1</action>
+ 				<action function="page">decrypt_redirect</action>
+ 			</action>
+ 
+ 			<action>
+ 				<touch key="back"/>
+-				<action function="set">tw_page_done=1</action>
+ 				<action function="page">decrypt_redirect</action>
+ 			</action>
+ 		</page>
+@@ -394,11 +392,18 @@
+ 		<page name="decrypt_redirect">
+ 			<action>
+ 				<condition var1="of_decrypt_from_menu" var2="1"/>
++				<action function="set">tw_page_done=1</action>
+ 				<action function="page">advanced</action>
+ 			</action>
+ 			<action>
+ 				<condition var1="of_decrypt_from_menu" var2="2"/>
++				<action function="set">tw_page_done=1</action>
+ 				<action function="page">decrypt_users</action>
++			</action>
++			<action>
++				<condition var1="of_decrypt_from_menu" op="!=" var2="1"/>
++				<condition var1="of_decrypt_from_menu" op="!=" var2="2"/>
++				<action function="page">decrypt</action>
+ 			</action>
+ 		</page>
+ 
+--- a/twres/pages/templates/templates.xml
++++ b/twres/pages/templates/templates.xml
+@@ -901,13 +901,11 @@
+ 
+ 			<action>
+ 				<touch key="home"/>
+-				<action function="set">tw_page_done=1</action>
+ 				<action function="page">decrypt_redirect</action>
+ 			</action>
+ 
+ 			<action>
+ 				<touch key="back"/>
+-				<action function="set">tw_page_done=1</action>
+ 				<action function="page">decrypt_redirect</action>
+ 			</action>
+ 		</template>
