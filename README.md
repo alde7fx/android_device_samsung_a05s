@@ -30,12 +30,12 @@
   <a href="https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/tree/fox_12.1"><b>Source</b></a>
 </p>
 
-**Bahasa Indonesia:** Download OrangeFox Recovery (berbasis TWRP) untuk Samsung Galaxy A05s SM-A057F, lengkap dengan cara flash lewat Odin.
+**Bahasa Indonesia:** Download OrangeFox Recovery (berbasis TWRP) untuk Samsung Galaxy A05s SM-A057F, lengkap dengan cara flash lewat Odin. **Wajib flash vbmeta disable sebelum pasang recovery.**
 
 > **Status:** Tested on all supported models, no known issues.
 
 > [!WARNING]
-> **For the supported models below only.** Requires an unlocked bootloader (unlocking erases all data) and a patched vbmeta. Flash at your own risk.
+> **For the supported models below only.** Requires an unlocked bootloader (unlocking erases all data) and a disabled vbmeta. Flash at your own risk.
 
 ---
 
@@ -96,19 +96,23 @@ Home and Back can no longer skip the boot decryption screen.
 
 ## <img src="images/icons/bolt.svg" width="24" alt=""> How to flash
 
-**Before you start:** back up your data to a computer, charge to at least 50%, and have your stock firmware ready. Make sure a patched vbmeta for your firmware is flashed.
+**Before you start:** back up your data to a computer, charge to at least 50%, and have your stock firmware ready.
+
+> [!CAUTION]
+> **Disabled vbmeta is required.** Flash a `vbmeta` with verification disabled, made for your exact model and firmware, before installing the recovery. Without it the phone may refuse to boot the recovery or may bootloop. Disabling vbmeta can require a data wipe.
 
 ```mermaid
 flowchart LR
-    A[Download .tar] --> B[Download mode] --> C[Odin: AP slot] --> D[Boot to recovery]
+    V[Flash disabled vbmeta] --> A[Download .tar] --> B[Download mode] --> C[Odin: AP slot] --> D[Boot to recovery]
 ```
 
-1. Download the `.tar` file under **Assets** on the [release page](https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/releases/tag/R12.0-a05s).
-2. Power off the phone.
-3. Hold Volume Up + Volume Down, then connect the USB cable (Download mode).
-4. In Odin, put the `.tar` file in the **AP** slot.
-5. Disable **Auto Reboot**, press Start and wait for PASS.
-6. Force restart, then hold Volume Up + Power with the USB cable connected.
+1. Flash the disabled `vbmeta` `.tar` with Odin (**AP** slot) in Download mode.
+2. Download the recovery `.tar` file under **Assets** on the [release page](https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/releases/tag/R12.0-a05s).
+3. Power off the phone.
+4. Hold Volume Up + Volume Down, then connect the USB cable (Download mode).
+5. In Odin, put the recovery `.tar` file in the **AP** slot.
+6. Disable **Auto Reboot**, press Start and wait for PASS.
+7. Force restart, then hold Volume Up + Power with the USB cable connected.
 
 > [!IMPORTANT]
 > **Boot straight into recovery.** If Android starts first, it may replace the custom recovery.
@@ -127,14 +131,14 @@ flowchart LR
 - **Strange file names in Data:** the partition is still encrypted. Decrypt it before copying or backing up.
 - **Phone returns to stock recovery:** flash again and boot straight into recovery.
 - **Odin reports FAIL:** check the bootloader is unlocked, you used the AP slot, and the cable and USB port work.
-- **Phone does not boot:** enter Download mode and restore the stock firmware for your exact model.
+- **Phone does not boot:** check that the disabled vbmeta was flashed. If it still fails, enter Download mode and restore the stock firmware for your exact model.
 
 </details>
 
 <details>
 <summary><b>FAQ</b></summary>
 
-- **Will this erase my data?** Flashing the recovery alone is not meant to, but unlocking the bootloader does.
+- **Will this erase my data?** Flashing the recovery alone is not meant to, but unlocking the bootloader does, and disabling vbmeta can require a wipe.
 - **Does it trip Knox?** Unofficial software can trip Knox permanently.
 - **Which models are supported?** See [Supported models](#supported-models).
 - **Can I build on a phone?** No, you need a Linux machine.
