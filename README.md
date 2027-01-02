@@ -2,9 +2,7 @@
 
 Device tree for building OrangeFox Recovery for the Samsung Galaxy A05s (SM-A057F).
 
-> **Status:** Release. All recovery features are working, including Ilitek and Himax touch.
->
-> Note for builders: a fresh build from this tree has not been verified yet.
+> **Status:** draft. This tree has not been build-tested yet.
 
 ## Device specifications
 
@@ -20,18 +18,6 @@ Device tree for building OrangeFox Recovery for the Samsung Galaxy A05s (SM-A057
 | Boot image header | v2 |
 | Source branch | fox_12.1 |
 
-## Working features
-
-- [x] Recovery boots
-- [x] Ilitek touchscreen
-- [x] Himax touchscreen
-- [x] Vibration
-- [x] Pattern / PIN / password decryption
-- [x] Home and Back cannot skip the decryption screen
-- [x] ADB and ADB sideload
-- [x] MTP, USB OTG and SD card
-- [x] Backup and restore
-
 ## What comes from where
 
 The base is [PH0X1K/custom_recovery_samsung_a05s](https://github.com/PH0X1K/custom_recovery_samsung_a05s), a TWRP 12.1 tree.
@@ -43,6 +29,16 @@ Taken from the OrangeFox R12.0 `recovery.img` dated 13 September 2026:
 - Kernel modules and touch firmware
 - Module loading scripts and init files
 - Decryption binaries and libraries
+
+## Features in the source image
+
+These files or changes are present in the image. Test each one after building.
+
+- Decryption support (qseecomd, KeyMint, Gatekeeper)
+- ADB sideload fix
+- Ilitek touchscreen driver and firmware
+- Himax and Chipone touch paths
+- Vibration module (`leds-qpnp-vibrator-ldo`)
 
 ## Repository layout
 
@@ -103,6 +99,17 @@ Requirements: unlocked bootloader and a patched vbmeta. Back up your data first.
 2. Boot the phone into Download mode.
 3. In Odin, put the tar in the AP slot and disable Auto Reboot.
 4. Flash, then boot directly into recovery.
+
+## Test checklist
+
+- [ ] Recovery boots
+- [ ] Touch works
+- [ ] Vibration works
+- [ ] Pattern / PIN / password decryption works
+- [ ] Home and Back cannot skip the decryption screen
+- [ ] ADB and ADB sideload work
+- [ ] MTP, USB OTG and SD card work
+- [ ] Backup and restore work
 
 ## Credits
 
