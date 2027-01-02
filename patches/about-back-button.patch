@@ -1,0 +1,16 @@
+--- a/twres/pages/settings.xml
++++ b/twres/pages/settings.xml
+@@ -1273,10 +1273,10 @@
+ 				<placement x="%card_txt_x%" y="%cardtxt_8%"/>
+ 				<text>ravindu644, SavedByLight</text>
+ 			</text>
+-			<action>
+-				<touch x="0" y="%card4_y%" w="730" h="264"/>
++			<button>
++				<placement x="0" y="%card4_y%" w="730" h="264"/>
+ 				<action function="page">about_alde</action>
+-			</action>
++			</button>
+ 			<!-- Card -->
+ 			
+ 			<!-- Credits button when maintainer is OrangeFox developer -->
