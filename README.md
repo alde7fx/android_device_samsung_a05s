@@ -10,15 +10,24 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/releases/tag/R12.0-a05s"><img src="https://img.shields.io/badge/OrangeFox-R12.0-ff7a00?style=for-the-badge" alt="OrangeFox R12.0"></a>
-  <a href="https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/releases"><img src="https://img.shields.io/github/downloads/ptindokomisi-cloud/orangefox_device_samsung_a05s/total?style=for-the-badge&color=2ea44f&label=Downloads" alt="Downloads"></a>
-  <img src="https://img.shields.io/badge/Device-a05s-1428a0?style=for-the-badge&logo=samsung&logoColor=white" alt="Device a05s">
+  <a href="https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/releases/tag/R12.0-a05s"><img src="https://img.shields.io/badge/⬇_DOWNLOAD-OrangeFox_R12.0-ff7a00?style=for-the-badge&labelColor=1f1f1f" alt="Download OrangeFox R12.0" height="48"></a>
 </p>
 
-<h3 align="center"><a href="https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/releases/tag/R12.0-a05s">⬇️ Download OrangeFox R12.0</a></h3>
+<p align="center">
+  <a href="https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/releases"><img src="https://img.shields.io/github/downloads/ptindokomisi-cloud/orangefox_device_samsung_a05s/total?style=flat-square&color=2ea44f&label=downloads" alt="Downloads"></a>
+  <a href="https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/stargazers"><img src="https://img.shields.io/github/stars/ptindokomisi-cloud/orangefox_device_samsung_a05s?style=flat-square&color=yellow" alt="Stars"></a>
+  <img src="https://img.shields.io/badge/device-a05s-1428a0?style=flat-square&logo=samsung&logoColor=white" alt="Device a05s">
+  <img src="https://img.shields.io/badge/SoC-Snapdragon_680-3253dc?style=flat-square&logo=qualcomm&logoColor=white" alt="Snapdragon 680">
+</p>
 
 <p align="center">
-  <a href="#-preview">Preview</a> · <a href="#-supported-models">Supported models</a> · <a href="#-how-to-flash">Flash</a> · <a href="#-working-features">Features</a> · <a href="#-troubleshooting">Help</a> · <a href="#-build-from-source">Build</a> · <a href="https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/tree/fox_12.1">Source (<code>fox_12.1</code>)</a>
+  <a href="#-preview"><b>Preview</b></a> &nbsp;•&nbsp;
+  <a href="#-supported-models"><b>Models</b></a> &nbsp;•&nbsp;
+  <a href="#-how-to-flash"><b>Flash</b></a> &nbsp;•&nbsp;
+  <a href="#-working-features"><b>Features</b></a> &nbsp;•&nbsp;
+  <a href="#-troubleshooting"><b>Help</b></a> &nbsp;•&nbsp;
+  <a href="#-build-from-source"><b>Build</b></a> &nbsp;•&nbsp;
+  <a href="https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/tree/fox_12.1"><b>Source</b></a>
 </p>
 
 **Bahasa Indonesia:** Download OrangeFox Recovery (berbasis TWRP) untuk Samsung Galaxy A05s SM-A057F, lengkap dengan cara flash lewat Odin.
@@ -28,15 +37,7 @@
 > [!WARNING]
 > **For the supported models below only.** Requires an unlocked bootloader (unlocking erases all data) and a patched vbmeta. Flash at your own risk.
 
-## 📱 Supported models
-
-| Model | Device |
-| --- | --- |
-| SM-A057F | Galaxy A05s |
-| SM-A057G | Galaxy A05s |
-| SM-A057M | Galaxy A05s |
-| SM-E145F | Galaxy F14 4G |
-| SM-M145F | Galaxy M14 4G |
+---
 
 ## 🖼 Preview
 
@@ -55,18 +56,41 @@
 
 ## ✅ Working features
 
-| Area | What works |
-| --- | --- |
-| Display & input | Recovery boot, Ilitek and Himax touch, vibration |
-| Security | Pattern, PIN and password decryption |
-| Connectivity | ADB and sideload, MTP, USB OTG |
-| Storage | SD card, backup and restore |
+<table align="center">
+  <tr>
+    <td align="center" width="200">🚀<br><b>Recovery boot</b></td>
+    <td align="center" width="200">👆<br><b>Touch</b><br><sub>Ilitek and Himax</sub></td>
+    <td align="center" width="200">📳<br><b>Vibration</b></td>
+    <td align="center" width="200">🔐<br><b>Decryption</b><br><sub>Pattern, PIN, password</sub></td>
+  </tr>
+  <tr>
+    <td align="center">💻<br><b>ADB and sideload</b></td>
+    <td align="center">🔌<br><b>MTP and USB OTG</b></td>
+    <td align="center">💾<br><b>SD card</b></td>
+    <td align="center">🗂<br><b>Backup and restore</b></td>
+  </tr>
+</table>
 
 Home and Back can no longer skip the boot decryption screen.
+
+## 📱 Supported models
+
+| Model | Device |
+| :---: | :--- |
+| `SM-A057F` | Galaxy A05s |
+| `SM-A057G` | Galaxy A05s |
+| `SM-A057M` | Galaxy A05s |
+| `SM-E145F` | Galaxy F14 4G |
+| `SM-M145F` | Galaxy M14 4G |
 
 ## ⚡ How to flash
 
 **Before you start:** back up your data to a computer, charge to at least 50%, and have your stock firmware ready. Make sure a patched vbmeta for your firmware is flashed.
+
+```mermaid
+flowchart LR
+    A[Download .tar] --> B[Download mode] --> C[Odin: AP slot] --> D[Boot to recovery]
+```
 
 1. Download the `.tar` file under **Assets** on the [release page](https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/releases/tag/R12.0-a05s).
 2. Power off the phone.
@@ -199,3 +223,7 @@ For pull requests: branch from `fox_12.1`, one change per commit, test on a real
 ## 🙏 Credits
 
 [@ptindokomisi-cloud](https://github.com/ptindokomisi-cloud) (maintainer) · [@SlingShotTheHot](https://github.com/SlingShotTheHot) (vibration and Ilitek touch) · [PH0X1K](https://github.com/PH0X1K), FathanIhdhar296, TheNoobDevs, jokonotobot0 (base device tree) · OrangeFox Recovery and TWRP teams
+
+---
+
+<p align="center"><sub>If this helped you, leave a ⭐ on the repo.</sub></p>
