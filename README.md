@@ -2,21 +2,33 @@
   <img src="images/banner.png" alt="ALDE7FX Recovery" width="100%">
 </p>
 
-# OrangeFox Recovery for Samsung Galaxy A05s (SM-A057F): Download and Flash
+<h1 align="center">🦊 OrangeFox Recovery for Samsung Galaxy A05s (SM-A057F): Download and Flash</h1>
 
-Download **OrangeFox R12.0**, a TWRP based custom recovery for the **Samsung Galaxy A05s** (SM-A057F, codename `a05s`, Snapdragon 680). This repository also holds the device tree.
+<p align="center">
+  Download <b>OrangeFox R12.0</b>, a TWRP based custom recovery for the <b>Samsung Galaxy A05s</b> (SM-A057F, codename <code>a05s</code>, Snapdragon 680).<br>
+  This repository also holds the device tree.
+</p>
+
+<p align="center">
+  <a href="https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/releases/tag/R12.0-a05s"><img src="https://img.shields.io/badge/OrangeFox-R12.0-ff7a00?style=for-the-badge" alt="OrangeFox R12.0"></a>
+  <a href="https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/releases"><img src="https://img.shields.io/github/downloads/ptindokomisi-cloud/orangefox_device_samsung_a05s/total?style=for-the-badge&color=2ea44f&label=Downloads" alt="Downloads"></a>
+  <img src="https://img.shields.io/badge/Device-a05s-1428a0?style=for-the-badge&logo=samsung&logoColor=white" alt="Device a05s">
+</p>
+
+<h3 align="center"><a href="https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/releases/tag/R12.0-a05s">⬇️ Download OrangeFox R12.0</a></h3>
+
+<p align="center">
+  <a href="#-preview">Preview</a> · <a href="#-supported-models">Supported models</a> · <a href="#-how-to-flash">Flash</a> · <a href="#-working-features">Features</a> · <a href="#-troubleshooting">Help</a> · <a href="#-build-from-source">Build</a> · <a href="https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/tree/fox_12.1">Source (<code>fox_12.1</code>)</a>
+</p>
 
 **Bahasa Indonesia:** Download OrangeFox Recovery (berbasis TWRP) untuk Samsung Galaxy A05s SM-A057F, lengkap dengan cara flash lewat Odin.
 
 > **Status:** Tested on all supported models, no known issues.
 
-### [⬇️ Download OrangeFox R12.0](https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/releases/tag/R12.0-a05s)
-
-[Preview](#preview) · [Supported models](#supported-models) · [Flash](#how-to-flash) · [Features](#working-features) · [Help](#troubleshooting) · [Build](#build-from-source) · [Source (`fox_12.1`)](https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/tree/fox_12.1)
-
+> [!WARNING]
 > **For the supported models below only.** Requires an unlocked bootloader (unlocking erases all data) and a patched vbmeta. Flash at your own risk.
 
-## Supported models
+## 📱 Supported models
 
 | Model | Device |
 | --- | --- |
@@ -26,9 +38,9 @@ Download **OrangeFox R12.0**, a TWRP based custom recovery for the **Samsung Gal
 | SM-E145F | Galaxy F14 4G |
 | SM-M145F | Galaxy M14 4G |
 
-## Preview
+## 🖼 Preview
 
-<table>
+<table align="center">
   <tr>
     <td align="center"><img src="images/1-about.png" width="260" alt="About"><br><b>About</b></td>
     <td align="center"><img src="images/2-files.png" width="260" alt="Files"><br><b>Files</b></td>
@@ -41,15 +53,20 @@ Download **OrangeFox R12.0**, a TWRP based custom recovery for the **Samsung Gal
   </tr>
 </table>
 
-## Working features
+## ✅ Working features
 
-Recovery boot · Ilitek and Himax touch · vibration · pattern, PIN and password decryption · ADB and sideload · MTP · USB OTG · SD card · backup and restore
+| Area | What works |
+| --- | --- |
+| Display & input | Recovery boot, Ilitek and Himax touch, vibration |
+| Security | Pattern, PIN and password decryption |
+| Connectivity | ADB and sideload, MTP, USB OTG |
+| Storage | SD card, backup and restore |
 
 Home and Back can no longer skip the boot decryption screen.
 
-## How to flash
+## ⚡ How to flash
 
-**Before you start:** back up your data to a computer, charge to at least 50%, and have your stock firmware ready.
+**Before you start:** back up your data to a computer, charge to at least 50%, and have your stock firmware ready. Make sure a patched vbmeta for your firmware is flashed.
 
 1. Download the `.tar` file under **Assets** on the [release page](https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/releases/tag/R12.0-a05s).
 2. Power off the phone.
@@ -58,11 +75,12 @@ Home and Back can no longer skip the boot decryption screen.
 5. Disable **Auto Reboot**, press Start and wait for PASS.
 6. Force restart, then hold Volume Up + Power with the USB cable connected.
 
-**Boot straight into recovery.** If Android starts first, it may replace the custom recovery.
+> [!IMPORTANT]
+> **Boot straight into recovery.** If Android starts first, it may replace the custom recovery.
 
 **After flashing, check:** touch, vibration, that the correct pattern/PIN unlocks data and a wrong one is rejected, `adb devices`, and a small backup.
 
-## Troubleshooting
+## 🛠 Troubleshooting
 
 <details>
 <summary><b>Common problems</b></summary>
@@ -81,12 +99,12 @@ Home and Back can no longer skip the boot decryption screen.
 
 - **Will this erase my data?** Flashing the recovery alone is not meant to, but unlocking the bootloader does.
 - **Does it trip Knox?** Unofficial software can trip Knox permanently.
-- **Which models are supported?** See [Supported models](#supported-models).
+- **Which models are supported?** See [Supported models](#-supported-models).
 - **Can I build on a phone?** No, you need a Linux machine.
 
 </details>
 
-## Build from source
+## 🏗 Build from source
 
 Building is optional. A fresh build from this tree has not been verified yet.
 
@@ -172,12 +190,12 @@ Output: `out/target/product/a05s/recovery.img`. To pack it for Odin: `tar -cf Or
 
 </details>
 
-## Bugs and contributing
+## 🐞 Bugs and contributing
 
 [Open an issue](https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/issues) with your model and firmware, recovery version, steps to reproduce, and `/tmp/recovery.log` (plus `dmesg` for hardware problems). Remove personal data from logs.
 
 For pull requests: branch from `fox_12.1`, one change per commit, test on a real device and say what you tested.
 
-## Credits
+## 🙏 Credits
 
 [@ptindokomisi-cloud](https://github.com/ptindokomisi-cloud) (maintainer) · [@SlingShotTheHot](https://github.com/SlingShotTheHot) (vibration and Ilitek touch) · [PH0X1K](https://github.com/PH0X1K), FathanIhdhar296, TheNoobDevs, jokonotobot0 (base device tree) · OrangeFox Recovery and TWRP teams
