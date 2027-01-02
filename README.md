@@ -69,6 +69,9 @@
     <td align="center">💾<br><b>SD card</b></td>
     <td align="center">🗂<br><b>Backup and restore</b></td>
   </tr>
+  <tr>
+    <td align="center" colspan="4">⚙️<br><b>Fastbootd</b><br><sub>Kernel flashing tested</sub></td>
+  </tr>
 </table>
 
 Home and Back can no longer skip the boot decryption screen.
