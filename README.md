@@ -2,7 +2,7 @@
   <img src="images/banner.png" alt="ALDE7FX Recovery" width="100%">
 </p>
 
-<h1 align="center">🦊 OrangeFox Recovery for Samsung Galaxy A05s (SM-A057F): Download and Flash</h1>
+<h1 align="center"><img src="images/icons/fox.svg" width="32" alt=""> OrangeFox Recovery for Samsung Galaxy A05s (SM-A057F): Download and Flash</h1>
 
 <p align="center">
   Download <b>OrangeFox R12.0</b>, a TWRP based custom recovery for the <b>Samsung Galaxy A05s</b> (SM-A057F, codename <code>a05s</code>, Snapdragon 680).<br>
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/releases/tag/R12.0-a05s"><img src="https://img.shields.io/badge/⬇_DOWNLOAD-OrangeFox_R12.0-ff7a00?style=for-the-badge&labelColor=1f1f1f" alt="Download OrangeFox R12.0" height="48"></a>
+  <a href="https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/releases/tag/R12.0-a05s"><img src="https://img.shields.io/badge/DOWNLOAD-OrangeFox_R12.0-ff7a00?style=for-the-badge&labelColor=1f1f1f&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDN2MTJNNiAxMGw2IDYgNi02TTQgMjFoMTYiLz48L3N2Zz4%3D" alt="Download OrangeFox R12.0" height="48"></a>
 </p>
 
 <p align="center">
@@ -21,12 +21,12 @@
 </p>
 
 <p align="center">
-  <a href="#-preview"><b>Preview</b></a> &nbsp;•&nbsp;
-  <a href="#-supported-models"><b>Models</b></a> &nbsp;•&nbsp;
-  <a href="#-how-to-flash"><b>Flash</b></a> &nbsp;•&nbsp;
-  <a href="#-working-features"><b>Features</b></a> &nbsp;•&nbsp;
-  <a href="#-troubleshooting"><b>Help</b></a> &nbsp;•&nbsp;
-  <a href="#-build-from-source"><b>Build</b></a> &nbsp;•&nbsp;
+  <a href="#preview"><b>Preview</b></a> &nbsp;•&nbsp;
+  <a href="#supported-models"><b>Models</b></a> &nbsp;•&nbsp;
+  <a href="#how-to-flash"><b>Flash</b></a> &nbsp;•&nbsp;
+  <a href="#working-features"><b>Features</b></a> &nbsp;•&nbsp;
+  <a href="#troubleshooting"><b>Help</b></a> &nbsp;•&nbsp;
+  <a href="#build-from-source"><b>Build</b></a> &nbsp;•&nbsp;
   <a href="https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/tree/fox_12.1"><b>Source</b></a>
 </p>
 
@@ -39,7 +39,9 @@
 
 ---
 
-## 🖼 Preview
+<a name="preview"></a>
+
+## <img src="images/icons/image.svg" width="24" alt=""> Preview
 
 <table align="center">
   <tr>
@@ -54,29 +56,33 @@
   </tr>
 </table>
 
-## ✅ Working features
+<a name="working-features"></a>
+
+## <img src="images/icons/check.svg" width="24" alt=""> Working features
 
 <table align="center">
   <tr>
-    <td align="center" width="200">🚀<br><b>Recovery boot</b></td>
-    <td align="center" width="200">👆<br><b>Touch</b><br><sub>Ilitek and Himax</sub></td>
-    <td align="center" width="200">📳<br><b>Vibration</b></td>
-    <td align="center" width="200">🔐<br><b>Decryption</b><br><sub>Pattern, PIN, password</sub></td>
+    <td align="center" width="200"><img src="images/icons/rocket.svg" width="32" alt=""><br><b>Recovery boot</b></td>
+    <td align="center" width="200"><img src="images/icons/touch.svg" width="32" alt=""><br><b>Touch</b><br><sub>Ilitek and Himax</sub></td>
+    <td align="center" width="200"><img src="images/icons/vibrate.svg" width="32" alt=""><br><b>Vibration</b></td>
+    <td align="center" width="200"><img src="images/icons/lock.svg" width="32" alt=""><br><b>Decryption</b><br><sub>Pattern, PIN, password</sub></td>
   </tr>
   <tr>
-    <td align="center">💻<br><b>ADB and sideload</b></td>
-    <td align="center">🔌<br><b>MTP and USB OTG</b></td>
-    <td align="center">💾<br><b>SD card</b></td>
-    <td align="center">🗂<br><b>Backup and restore</b></td>
+    <td align="center"><img src="images/icons/laptop.svg" width="32" alt=""><br><b>ADB and sideload</b></td>
+    <td align="center"><img src="images/icons/plug.svg" width="32" alt=""><br><b>MTP and USB OTG</b></td>
+    <td align="center"><img src="images/icons/sdcard.svg" width="32" alt=""><br><b>SD card</b></td>
+    <td align="center"><img src="images/icons/folder.svg" width="32" alt=""><br><b>Backup and restore</b></td>
   </tr>
   <tr>
-    <td align="center" colspan="4">⚙️<br><b>Fastbootd</b><br><sub>Kernel flashing tested</sub></td>
+    <td align="center" colspan="4"><img src="images/icons/gear.svg" width="32" alt=""><br><b>Fastbootd</b><br><sub>Kernel flashing tested</sub></td>
   </tr>
 </table>
 
 Home and Back can no longer skip the boot decryption screen.
 
-## 📱 Supported models
+<a name="supported-models"></a>
+
+## <img src="images/icons/phone.svg" width="24" alt=""> Supported models
 
 | Model | Device |
 | :---: | :--- |
@@ -86,7 +92,9 @@ Home and Back can no longer skip the boot decryption screen.
 | `SM-E145F` | Galaxy F14 4G |
 | `SM-M145F` | Galaxy M14 4G |
 
-## ⚡ How to flash
+<a name="how-to-flash"></a>
+
+## <img src="images/icons/bolt.svg" width="24" alt=""> How to flash
 
 **Before you start:** back up your data to a computer, charge to at least 50%, and have your stock firmware ready. Make sure a patched vbmeta for your firmware is flashed.
 
@@ -107,7 +115,9 @@ flowchart LR
 
 **After flashing, check:** touch, vibration, that the correct pattern/PIN unlocks data and a wrong one is rejected, `adb devices`, and a small backup.
 
-## 🛠 Troubleshooting
+<a name="troubleshooting"></a>
+
+## <img src="images/icons/wrench.svg" width="24" alt=""> Troubleshooting
 
 <details>
 <summary><b>Common problems</b></summary>
@@ -126,12 +136,14 @@ flowchart LR
 
 - **Will this erase my data?** Flashing the recovery alone is not meant to, but unlocking the bootloader does.
 - **Does it trip Knox?** Unofficial software can trip Knox permanently.
-- **Which models are supported?** See [Supported models](#-supported-models).
+- **Which models are supported?** See [Supported models](#supported-models).
 - **Can I build on a phone?** No, you need a Linux machine.
 
 </details>
 
-## 🏗 Build from source
+<a name="build-from-source"></a>
+
+## <img src="images/icons/build.svg" width="24" alt=""> Build from source
 
 Building is optional. A fresh build from this tree has not been verified yet.
 
@@ -217,16 +229,20 @@ Output: `out/target/product/a05s/recovery.img`. To pack it for Odin: `tar -cf Or
 
 </details>
 
-## 🐞 Bugs and contributing
+<a name="bugs-and-contributing"></a>
+
+## <img src="images/icons/bug.svg" width="24" alt=""> Bugs and contributing
 
 [Open an issue](https://github.com/ptindokomisi-cloud/orangefox_device_samsung_a05s/issues) with your model and firmware, recovery version, steps to reproduce, and `/tmp/recovery.log` (plus `dmesg` for hardware problems). Remove personal data from logs.
 
 For pull requests: branch from `fox_12.1`, one change per commit, test on a real device and say what you tested.
 
-## 🙏 Credits
+<a name="credits"></a>
+
+## <img src="images/icons/heart.svg" width="24" alt=""> Credits
 
 [@ptindokomisi-cloud](https://github.com/ptindokomisi-cloud) (maintainer) · [@SlingShotTheHot](https://github.com/SlingShotTheHot) (vibration and Ilitek touch) · [PH0X1K](https://github.com/PH0X1K), FathanIhdhar296, TheNoobDevs, jokonotobot0 (base device tree) · OrangeFox Recovery and TWRP teams
 
 ---
 
-<p align="center"><sub>If this helped you, leave a ⭐ on the repo.</sub></p>
+<p align="center"><sub>If this helped you, leave a <img src="images/icons/star.svg" width="14" alt="star"> on the repo.</sub></p>
